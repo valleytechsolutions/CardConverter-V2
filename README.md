@@ -4,6 +4,8 @@ CardConverter V2 adapts the 14-pin expansion port on the **M5Stack Cardputer ADV
 
 ![CardConverter V2 component side with ADV and Zero GPIO numbers aligned above each header pin](docs/pinout.png)
 
+**[Download V2 Gerber ZIP for JLCPCB](https://github.com/valleytechsolutions/CardConverter-V2/releases/download/V2/CardConverter-V2-Gerbers.zip)** · [License](LICENSE)
+
 [Full-size pinout](docs/pinout.png) · [Front](docs/front.png) · [Back](docs/back.png) · [PCB fabrication files](gerbers/)
 
 ## Using the IR receiver
@@ -58,14 +60,16 @@ Viewed from the component side as shown above, the square pad at the top right o
 
 ## PCB fabrication
 
-The **84.4 × 16.5 mm** board has two copper layers and 4 mm corner radii. The [gerbers](gerbers/) directory contains the KiCad 10.0.5 manufacturing export, including both copper layers, masks, silkscreens, paste layers, the board outline, plated and non-plated drill files, and two drill maps.
+1. Download **[CardConverter-V2-Gerbers.zip](https://github.com/valleytechsolutions/CardConverter-V2/releases/download/V2/CardConverter-V2-Gerbers.zip)** from the [V2 release](https://github.com/valleytechsolutions/CardConverter-V2/releases/tag/V2). Keep the ZIP intact.
+2. Open the [JLCPCB quote page](https://cart.jlcpcb.com/quote), select **Add gerber file** and upload that ZIP.
+3. Check the preview for **2 copper layers**, an **84.4 × 16.5 mm** outline with 4 mm corner radii and holes aligned with the header pads.
 
-To make a fabrication ZIP from a local clone, run this command from the repository root.
+This download is for **bare PCBs**. The IR receiver, switch, headers and other components require separate assembly. The release does not include a bill of materials, placement files, schematic or editable KiCad project.
 
-```sh
-git archive --format=zip --output=CardConverter-V2-Gerbers.zip HEAD:gerbers
-```
-
-The two `*-drl_map.gbr` files are reference drawings. Use the `.drl` files for drilling. The editable KiCad project, schematic, bill of materials and placement files are not included.
+The ZIP contains all 13 files in [gerbers](gerbers/), including the plated and non-plated `.drl` files and two reference drill maps. GitHub’s automatic source archives contain the entire repository. Use the Gerber ZIP for [JLCPCB’s upload process](https://jlcpcb.com/help/article/how-to-generate-gerber-and-drill-files-in-kicad-9).
 
 ![CardConverter V2 bare PCB viewed from the back](docs/back.png)
+
+## License
+
+You can build your own boards, pay a fabricator such as JLCPCB to make them and share them for free under the [CardConverter V2 Noncommercial Hardware License](LICENSE). **Selling the files, bare boards, assembled boards, kits or modified versions requires prior written permission from Valleytech Custom Solutions.**

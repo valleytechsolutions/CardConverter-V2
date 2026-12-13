@@ -1,0 +1,56 @@
+CardConverter V2 Noncommercial Hardware License
+Version 1.0
+
+Copyright (c) 2026 Valleytech Custom Solutions
+
+Scope
+
+This license covers the CardConverter V2 design files, Gerbers, drill files,
+artwork and documentation that Valleytech Custom Solutions provides in this
+repository and its releases. The terms also apply to modified versions to the
+extent they use these materials.
+
+Permitted use
+
+Valleytech Custom Solutions grants you a worldwide, royalty-free, nonexclusive
+license to copy, study, modify and share these materials and to make, use and
+give away boards based on them for noncommercial purposes. This includes
+personal builds, educational projects and gifts.
+
+When sharing files or giving away boards, keep existing notices and provide
+a copy of this license or a link to it. Identify any changes you made. You
+may provide the notice separately from the board or fabrication ZIP.
+
+Paid fabrication and assembly
+
+You may send the files to a fabrication or assembly service such as JLCPCB
+and pay it to make boards for a permitted use. The service may copy and
+process the files, produce the boards and charge for fulfilling your order.
+This permission covers only your order. It does not allow the service to
+list the design for sale, make stock for resale or supply other customers
+from your files.
+
+No sales or commercial use
+
+Except for the paid services described above, you need prior written
+permission from Valleytech Custom Solutions to use these materials for
+commercial purposes.
+
+Without that permission, you may not sell, offer for sale, manufacture for
+sale or distribute for payment the files, modified versions of the files,
+or any bare or assembled boards made from them. This includes kits, bundles
+and other products containing those boards.
+
+This restriction applies even if you charge only enough to recover costs.
+Changing the name, branding or layout does not remove these conditions
+from a design that still uses the licensed materials.
+
+Other rights
+
+Valleytech Custom Solutions reserves all rights it has not expressly granted.
+This license covers only rights Valleytech Custom Solutions can grant. It
+does not restrict rights you have independently under applicable law or
+grant permission to use third-party trademarks.
+
+The materials are provided as is, without warranty, to the extent permitted
+by law.
