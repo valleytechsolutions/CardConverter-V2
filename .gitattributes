@@ -1,0 +1,4 @@
+/gerbers/* -text
+*.png binary
+*.md text eol=lf
+.gitattributes text eol=lf
